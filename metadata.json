@@ -1,0 +1,6 @@
+{
+  "name": "SpeakEasy",
+  "description": "Practice everyday English through relaxed, encouraging conversations tailored to your level, with natural vocabulary notes and voice playback.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
